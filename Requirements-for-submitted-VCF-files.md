@@ -22,7 +22,6 @@ chr22  30998425 .  C   CTTTTTNT
 file containing SVs / CNVs would usually include a header like:
 #### 6. The files should contain the variants information on all sites in a sample genome to avoid missing positions. If file contain only variants that different from reference, missing position will be found. To ensure that the package run properly. The input file should be processed as described below. 
 
-### Default input GVCF file for PharmVIP 
 The GVCF file should look like this:
 ```
 #CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	NA12878
