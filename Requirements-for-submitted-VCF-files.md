@@ -1,5 +1,3 @@
-# Welcome to the pharmvip-guideline wiki!
-
 ## Requirements for submitted VCF files
 PharmVIP accepts VCF files that:
 1. vcf or vcf.gz is required.
